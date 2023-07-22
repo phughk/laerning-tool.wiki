@@ -1,0 +1,28 @@
+This page describes the API and the concepts behind it.
+
+[cols="2,4"]
+|===
+|Concept |Description
+
+| Dataset
+| This is a processed XML file that is stored in the internal database. It contains questions, answers, and metadata
+
+| Game
+| A single session of asking and answering questions from a dataset.
+
+| User
+| This is a registered user with this service. They have their own history of games, statistics, and other details.
+
+== Dataset
+Datasets get imported during the start of the program.
+You can place the XML files into the /data directory.
+
+== Game
+Games must be created from a Dataset.
+So when using the API, it is worth having found a Dataset that you want to create a Game with.
+Once the Game is created, requesting a Game shows the state of the Game.
+Posting to a Game is a way of answering the current question - this returns the Game state after having answered.
+
+== Profile
+This will be a way of viewing stats.
+Currently unimplemented.
