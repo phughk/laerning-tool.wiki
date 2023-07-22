@@ -12,6 +12,7 @@ This page describes the API and the concepts behind it.
 
 | User
 | This is a registered user with this service. They have their own history of games, statistics, and other details.
+|===
 
 == Dataset
 Datasets get imported during the start of the program.
